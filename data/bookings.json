@@ -1,0 +1,107 @@
+[
+  {
+    "id": "seed-booking-1",
+    "reference": "GLW-2026-4812",
+    "createdAt": "2026-12-14T17:08:29.463Z",
+    "status": "confirmed",
+    "postcode": "G12 8QQ",
+    "outwardCode": "G12",
+    "areaLabel": "West End (G12)",
+    "services": [
+      {
+        "id": "full-service",
+        "name": "Full Mobile Service & Safety Overhaul",
+        "priceGbp": 75,
+        "durationMinutes": 90
+      }
+    ],
+    "date": "2026-12-17",
+    "timeSlot": "10:00 - 12:00",
+    "customer": {
+      "name": "Callum MacLeod",
+      "phone": "07700 900412",
+      "email": "callum.macleod@example.co.uk",
+      "address": "Flat 2/1, 48 Byres Road, Glasgow",
+      "notes": "Specialized Sirrus hybrid — front brake rubbing slightly after wet commute."
+    },
+    "bookingFeeGbp": 15,
+    "servicesTotalGbp": 75,
+    "estimatedTotalGbp": 90,
+    "paymentStatus": "paid_mock",
+    "paymentMethodLast4": "4242"
+  },
+  {
+    "id": "seed-booking-2",
+    "reference": "GLW-2026-4819",
+    "createdAt": "2026-12-15T05:08:29.463Z",
+    "status": "en_route",
+    "postcode": "G41 3AB",
+    "outwardCode": "G41",
+    "areaLabel": "Southside (G41)",
+    "services": [
+      {
+        "id": "puncture-repair",
+        "name": "Puncture Repair & Tube Replacement",
+        "priceGbp": 22,
+        "durationMinutes": 30
+      },
+      {
+        "id": "gear-tuning",
+        "name": "Gear Indexing & Drivetrain Tune",
+        "priceGbp": 35,
+        "durationMinutes": 45
+      }
+    ],
+    "date": "2026-12-16",
+    "timeSlot": "14:00 - 16:00",
+    "customer": {
+      "name": "Fiona Stewart",
+      "phone": "07700 900885",
+      "email": "fiona.stewart@example.co.uk",
+      "address": "112 Kilmarnock Road, Shawlands, Glasgow",
+      "notes": "Rear tyre flat (700x28c Presta valve) and skipping in middle gears."
+    },
+    "bookingFeeGbp": 15,
+    "servicesTotalGbp": 57,
+    "estimatedTotalGbp": 72,
+    "paymentStatus": "paid_mock",
+    "paymentMethodLast4": "8819"
+  },
+  {
+    "id": "seed-booking-3",
+    "reference": "GLW-2026-4795",
+    "createdAt": "2026-12-13T11:08:29.463Z",
+    "status": "completed",
+    "postcode": "G3 8EX",
+    "outwardCode": "G3",
+    "areaLabel": "City Centre & Finnieston (G3)",
+    "services": [
+      {
+        "id": "chain-replacement",
+        "name": "Chain Replacement & Wear Check",
+        "priceGbp": 40,
+        "durationMinutes": 35
+      },
+      {
+        "id": "brake-adjustment",
+        "name": "Brake Adjustment & Pad Fit",
+        "priceGbp": 30,
+        "durationMinutes": 40
+      }
+    ],
+    "date": "2026-12-15",
+    "timeSlot": "08:00 - 10:00",
+    "customer": {
+      "name": "Alistair Reid",
+      "phone": "07700 900193",
+      "email": "alistair.reid@example.co.uk",
+      "address": "19 Argyle Street, Finnieston, Glasgow",
+      "notes": "11-speed Shimano 105 road bike. Parked in courtyard bike shed."
+    },
+    "bookingFeeGbp": 15,
+    "servicesTotalGbp": 70,
+    "estimatedTotalGbp": 85,
+    "paymentStatus": "paid_mock",
+    "paymentMethodLast4": "1104"
+  }
+]
