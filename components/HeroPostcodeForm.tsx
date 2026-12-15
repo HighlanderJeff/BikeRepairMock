@@ -38,7 +38,7 @@ export function HeroPostcodeForm() {
               if (error) setError(null);
             }}
             placeholder="Enter postcode (e.g. G12 8QQ)"
-            className="w-full rounded-xl border border-slate-300 bg-white py-3.5 pl-11 pr-4 text-sm font-medium text-slate-900 placeholder:text-slate-400 shadow-sm focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/20"
+            className="w-full rounded-xl border border-slate-300 bg-white py-3.5 pl-11 pr-4 text-sm font-medium text-slate-900 placeholder:text-slate-400 shadow-sm focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/20 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-emerald-500"
           />
         </div>
         <button
@@ -50,14 +50,29 @@ export function HeroPostcodeForm() {
         </button>
       </div>
       {error ? (
-        <p className="mt-2 flex items-center gap-1.5 text-xs font-medium text-rose-600">
+        <p className="mt-2 flex items-center gap-1.5 text-xs font-medium text-rose-600 dark:text-rose-400">
           <AlertCircle className="h-4 w-4 shrink-0" />
           {error}
         </p>
       ) : (
-        <p className="mt-2 text-xs text-slate-500">
-          Try <button type="button" onClick={() => setPostcode("G12 8QQ")} className="underline hover:text-emerald-700 cursor-pointer">G12 8QQ</button> (covered) or{" "}
-          <button type="button" onClick={() => setPostcode("EH1 1YZ")} className="underline hover:text-emerald-700 cursor-pointer">EH1 1YZ</button> (outside area).
+        <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
+          Try{" "}
+          <button
+            type="button"
+            onClick={() => setPostcode("G12 8QQ")}
+            className="underline hover:text-emerald-700 dark:hover:text-emerald-400 cursor-pointer"
+          >
+            G12 8QQ
+          </button>{" "}
+          (covered) or{" "}
+          <button
+            type="button"
+            onClick={() => setPostcode("EH1 1YZ")}
+            className="underline hover:text-emerald-700 dark:hover:text-emerald-400 cursor-pointer"
+          >
+            EH1 1YZ
+          </button>{" "}
+          (outside area).
         </p>
       )}
     </form>
